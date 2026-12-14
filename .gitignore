@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+# CST project folders and solver output (large); keep exported .s1p only
+*.cst
+Cavity/
